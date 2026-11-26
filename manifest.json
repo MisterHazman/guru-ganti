@@ -1,0 +1,11 @@
+{
+  "name": "Guru Ganti",
+  "short_name": "Guru Ganti",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14304D",
+  "theme_color": "#14304D",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
